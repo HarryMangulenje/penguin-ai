@@ -1,6 +1,6 @@
 {
   "name": "Penguin AI",
-  "short_name": "Penguin AI",
+  "short_name": "Pq",
   "description": "Chat, create images, edit, convert files, research and solve maths.",
   "start_url": "./index.html",
   "scope": "./",
